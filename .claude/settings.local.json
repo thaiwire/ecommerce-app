@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(find src *)",
+      "Bash(dir /s /b schema.sql seed.sql .env.local src\\\\app\\\\api src\\\\app\\\\customers src\\\\app\\\\products src\\\\app\\\\orders src\\\\lib src\\\\types)"
+    ]
+  }
+}
